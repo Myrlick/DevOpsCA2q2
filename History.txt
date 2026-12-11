@@ -1,0 +1,185 @@
+    1  git config --global status
+    2  git config --list
+    3  git config --global user.email "dmytrobadaiev@gmail.com"
+    4  git config --global user.name "Dmytro Badaiev"
+    5  git config --global init.defaultBranch main
+    6  ssh -T git@github.com
+    7  gh auth login
+    8  cd
+    9  mkdir DevOps/CA1
+   10  mkdir "DevOps/CA1"
+   11  mkdir devopsca1
+   12  cd devopsca1/
+   13  ls
+   14  git clone https://github.com/pearse1104/CA1-Cloud
+   15  ls
+   16  cd Ca
+   17  cd CA1-Cloud/
+   18  ls
+   19  bash user.sh
+   20  ls
+   21  git status
+   22  git remote add origin https://github.com/Myrlick/devopsCA1cloud.git
+   23  git remote -v
+   24  git remote set-url origin https://github.com/Myrlick/devopsCA1cloud.git
+   25  git remote -v
+   26  git add .
+   27  git commit -m "2 files commit task 7"
+   28  git push -u origin main
+   29  cd ..
+   30  git clone https://github.com/pearse1104/x00228529
+   31  l
+   32  cd x00228529/
+   33  ls
+   34  cd 
+   35  cd devopsca1/
+   36  ls
+   37  cd ca
+   38  cd CA1-Cloud/
+   39  ls
+   40  mv user.sh ../x00228529/
+   41  cd ../x00228529/
+   42  ls
+   43  bash user.sh 
+   44  ls
+   45  cat myID.txt 
+   46  git status
+   47  git add .
+   48  git commit -m "2 files commit task 3"
+   49  git push
+   50  git switch myCloudBranch
+   51  git branch
+   52  git pull
+   53  git switch myCloudBranch
+   54  nano myID.txt 
+   55  git add .
+   56  git commit -m "Second Version"
+   57  git push
+   58  history > history.txt
+   59  git status
+   60  git switch main
+   61  git add .
+   62  git commit -m "history commit"
+   63  git push
+   64  git pull
+   65  git fetch
+   66  nano myID.txt 
+   67  git rm history.txt
+   68  ls
+   69  rm hi
+   70  git pull
+   71  git status
+   72  git config pull.rebase false
+   73  git pull
+   74  git status
+   75  git push
+   76  git pull
+   77  git restore staged history.txt
+   78  git log --oneline
+   79  git status
+   80  git commit -m "tryna fix"
+   81  git pull
+   82  git status
+   83  git push
+   84  history > history.txt
+   85  git commit -m "history added"
+   86  git add .
+   87  git commit -m "history added"
+   88  git push
+   89  1;2c0;276;0cls
+   90  ls
+   91  mkdir devopsca2
+   92  echo VI VSE HUSEOS
+   93  clear
+   94  pwd
+   95  ls
+   96  cd devopsca2
+   97  git clone https://github.com/pearse1104/DevOpsCA2q1
+   98  cd DevOpsCA2q1/
+   99  ls
+  100  nano cicd.yml 
+  101  mkdir .github/workflows
+  102  ls
+  103  mkdir .github
+  104  cd .github/
+  105  mkdir workflows
+  106  ls
+  107  cd ..
+  108  mv cicd.yml .github/workflows/
+  109  ls
+  110  ls .github/workflows/
+  111  git status
+  112  git add .
+  113  git commit - "cicd push"
+  114  git commit -m "cicd push"
+  115  git push
+  116  git remote
+  117  git remote set origin https://github.com/Myrlick/DevOpsCA2q1/settings/pages
+  118  git remote set-url https://github.com/Myrlick/DevOpsCA2q1/settings/pages
+  119  git remote remove origin
+  120  git remote
+  121  git remote add origin https://github.com/Myrlick/DevOpsCA2q1/settings/pages
+  122  git remote
+  123  git push
+  124  git push --set-upstream origin main
+  125  git remote remove origin
+  126  git remote add origin https://github.com/Myrlick/DevOpsCA2q1
+  127  git push
+  128  git push --set-upstream origin main
+  129  nano index.html
+  130  git status
+  131  git add .
+  132  whoami > Me.txt
+  133  history > History.txt
+  134  git add .
+  135  git commit -m "changed index.html and added history files"
+  136  git push
+  137  cd ..
+  138  git clone https://github.com/pearse1104/DevOpsCA2q2
+  139  ls DevOpsCA2q2
+  140  cd DevOpsCA2q2
+  141  ls
+  142  nano bash-ci.yml
+  143  ls
+  144  mkdir .github
+  145  mkdir .github/workflows
+  146  mv bash-ci.yml .github/workflows/
+  147  ls
+  148  nano hello.sh
+  149  git remote remove origin
+  150  git remote
+  151  git remote add origin https://github.com/Myrlick/DevOpsCA2q2
+  152  git status
+  153  git add .
+  154  git commit -m "changed bash-ci.yml and moved it; edited hello.sh"
+  155  git push
+  156  git push --set-upstream origin main
+  157  nano hello.sh
+  158  git add .
+  159  git commit -m "fixed the SC2148 ERROR"
+  160  git push
+  161  nano .github/workflows/bash-ci.yml
+  162  git switch -C BASH-CI
+  163  git status
+  164  git switch -C main
+  165  git status
+  166  git add .
+  167  git commit -m "changed workflow so that it only triggers on push to BASH-CI"
+  168  git push
+  169  git switch BASH-CI
+  170  ls
+  171  nano hello.sh
+  172  git add .
+  173  git status
+  174  git commit -m "changed hello.sh"
+  175  git push
+  176  git push --set-upstream origin BASH-CI
+  177  nano .github/workflows/bash-ci.yml
+  178  git add .
+  179  nano hello.sh 
+  180  nano index.html 
+  181  git add .
+  182  git commit -m "commit"
+  183  git push
+  184  whoami > Me.txt
+  185  history > History.txt
