@@ -2,7 +2,7 @@ name: devops ca2 q2 CI pipeline
 
 on:
   push:
-    branches: [ main ]
+    branches: [ BASH-CI ]
     paths:
       - '**.sh' #Triggers when bash is edited
 
