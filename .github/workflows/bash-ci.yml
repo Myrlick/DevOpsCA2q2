@@ -1,4 +1,15 @@
+name: devops ca2 q2 CI pipeline
 
+on:
+  push:
+    branches: [ main ]
+    paths:
+      - '**.sh' #Triggers when bash is edited
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
 
 jobs:
   ci-bash:
