@@ -1,2 +1,2 @@
 #!/bin/bash
-echo "ca2 bash CI cloud from Pearse"
+echo "ca2q2 bash CI cloud from Pearse and Dmytro"
